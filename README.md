@@ -2,11 +2,7 @@
 
 **Repo:** `tzmughal/web-scraping-ml-pipeline` — https://github.com/tzmughal/web-scraping-ml-pipeline
 
-A portfolio project by **Muhammad Talha Zahid** — BS Computer Science
-(Allama Iqbal Open University, 2020–2024); Operations Analyst, Honda
-Downtown Rawalpindi (Nov 2025–Aug 2026); freelance Data Scientist &
-Analyst on Fiverr since Aug 2023 (180+ projects). Built to match an
-AI/ML Engineer role: collect, scrape and preprocess data for ML
+Built to match an AI/ML Engineer role: collect, scrape and preprocess data for ML
 training, with async scraping, multi-threaded cleaning, and a
 database layer for SQLite, PostgreSQL and MongoDB.
 
